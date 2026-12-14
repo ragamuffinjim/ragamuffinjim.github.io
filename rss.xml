@@ -1,481 +1,280 @@
-<rss version="2.0">
-<channel>
-<title>ragamuffinjim</title>
-<link>https://ragamuffinjim.github.io</link>
-<description>This is my personal webpage. I built it because I want to be in a decentralized, free, open and democratic internet.</description>
-
-<item>
-<title>AI Ate My Editor</title>
-<link>https://ragamuffinjim.github.io/2026-12-12-justplaying.html</link>
-<guid>https://ragamuffinjim.github.io/2026-12-12-justplaying.html</guid>
-<pubDate>Mon, 14 Dec 2026 01:37:23 GMT</pubDate>
-<description><![CDATA[<article>
-    <header>
-        <h1>AI ate my editor!</h1>
-        <aside></aside>
-    </header>
-    <h2></h2>
-    <p>Ok so after trying to fiddle with Emacs again yesterday I decided that I was working the hard way with this blog and decided return to VSCode and play with that. I like VSCode because I can work away and open up a simple server and look at the project in a web browser while I work and then when I like it I can push a button or two in VSCode and send it over to Github to publish the webpage. </p>
-    <p>Well when I opened VSCode and started working nothing worked the way I remembered it working and VSCode had been taken over by some AI stuff and some predictive text thing that was annoying as hell. I mean annoying to the point that I could barely even work at all.</p>
-    <p>So I opened up a web browser and listed my complaints about whatever happened in VSCode that gave me predictive text and why none of of previous settings no longer worked, like using tab completion to close all my HTML tags. </p>
-    <p>Google gave me three or four options on how to fix the issue. I tried all the delicate surgical kind of things to fix it and none of them really worked. I was about to jumps ship and go back to using Notepad which is about the simplest text editor around. I am not really a big fan of that idea, so I ended up using what Google called a nuclear option and chose that. </p>
-    <p>Holy Carp! It worked! Even the formatting is better now. All the old settings work. VSCode may be back! \o/</p>
-    <p>So I am going to continue on my merry way with this page and do through the whole shebang and see if it works. I think I want to return to blogging and return to this "site" or whatever one calls it.</p>
-    <h2>Why Does Any of That Matter?</h2>
-    <p>Well a couple of reasons. Firstly, I say in the footer below that no generative AI was used in the making of this site <b><i>AND I MEAN IT!</i></b> I do not even use a spellchecker on this site. AI did not write one sentence of <a href="https://ragamuffinjim.github.io">this entire site.</a> It did not write one line of code for it either.</p>
-    <p>Secondly, I want this site to be me not some demented robot. This blog is going to be about <i>my</i> life, <i>my</i> writing. <i>my</i> creativity, <i>my</i> projects or whatever.</p>
-    <p>I have another blog where I play with AI and use AI to create stuff. I tell everyone what is AI generated. Sure, my batshit crazy mind had to come up with that stuff for AI to create. Only a moron would assume that stuff is real. </p>
-    <p>I know this is not much of a comeback post for the couple of people that may be following me but it is what it is, a comeback of sorts.</p>
-
-
-    <hr>
-    <p>WRITTEN BY A HUMAN. <a href="https://declare-ai.org/1.0.0-alpha1/none.html">NO generative AI used.</a></p>
-    <hr>
-    <p><a href="mailto:ragamuffinjim@gmail.com?subject=AI Ate My Editor">Reply to this post</a></p>
-    <p><a href="rss.xml">Follow with RSS</a></p>
-
-</article>]]>
-</description>
-
-<item>
-<title>Being a good steward</title>
-<link>https://ragamuffinjim.github.io/2026-05-17.html</link>
-<guid>https://ragamuffinjim.github.io/2026-05-17.html</guid>
-<pubDate>Sun, 17 May 2026 12:43:32 GMT</pubDate>
-<description><![CDATA[
-<article>
-    <header>
-        <h1>Being a good steward</h1>
-        <aside>Random thoughts on cybertech and being a good steward</aside>
-    </header>
-    <h2>Stewardship</h2>
-
-<p>Let's just be honest here for a moment, I have never been much of an environmentatlist. That's not to say that I am necessarily opposed to evironmentalism. Stewardship of our resources is a very wise way to live after all. Living a sustainable lifestyle seems to take more time and money than I have ever had. So the end result is that I end up a net consumer rather than a producer.</p>
-
-<p>We've tried several times to adopt a minimalist lifestyle. While this is, at times, is a huge priority we never seem to cross the finish line. Life seems to get in the way and most of the time the easy way is the way that gets taken. Adopting minimalism seems to be a perpetual goal. A goal that can never really be achieved but a lifelong goal  that step by step makes life better as we try.</p>
-
-<p>Digital stuff is a blessing and a curse. We can do so much to simplify life with the amazing technology we have today. We can keep all sorts of things digitally. Photos, music, files personal and professional, books, movies... the list goes on and on. This can simplify our lives on a grand scale once we figure out the ins-and-outs of what we need on a personal organic level.</p>
-
-<p>There are a couple of downsides to our digital life though. Tech stuff seems to reproduce like rabbits. We all seem to have a phone, a computer, a tablet, smartwatch, printer, external storage, a plethora of wires, adapters, and associates single purpose peripheral things. Computer tech seems to be very non-minimalistic.</p>
-
-<p>Then we have the electricity! Each and everyone of these things need power of some sort to function. I remember reading an article several years ago that said that keeping a desktop computer on all the time cost the consumer something like $15 a month or roughly $180 a year. Now multiply this by however many devices you have! Another study that I read stated that battery powered devices, like phones and tablets, may actually cost more due to the fact that most of us have <abbr title="Fear of Missing Out">FOMO</abbr>so we charge our devices more often than we probably need to.</p>
-
-<p>Then we have the data centers that make our digital lives possible. I don't know how many data centers reside in Texas already but several more are being built as I type this out. Texas is generaly a hot and dry place. Data centers require massive amounts of power to operate and massive amounts of water to help cool the center down so the stuff doesn't over heat. </p>
-
-<aside>This AI revolution is only making things worse</aside>
-
-<p>These data centers have got me to thinking about my own footprint. I am a long standing netizen and want to participate in that world but are my choices driving the price of everything up and creating a world with air we can't breathe and unbearable temperatures?</p>
-
-<p>The environment is one of the reasons why so many things in my own life are under scrutiny. Things like my car-dependence, doing my woodworking with hand tools instead of powertools, simplifying my web pages down to almost the simplest  thing possible, and eliminating all the internet tech except for the cellphone.</p>
-
-<p>I read a book not too long ago titled Abundance by Ezra Klein and some other dude of importance whose name is lost to me at the moment. It is kind of one of those utopian visionary tomes with a lot of grand ideas and, though it has some practical ideas, it is generally lacking of a plan on how to achieve those goals. In spite of this I did come away from the book with the thought that in this world there is enough for everyone but not enough for any one person's greed.</p>
-
-<p>Maybe that is enough for this post.</p>
-
-    <hr>
-    <p>WRITTEN BY A HUMAN. <a href="https://declare-ai.org/1.0.0-alpha1/none.html">NO generative AI used.</a></p>
-    <hr>
-    <p><a href="mailto:ragamuffinjim@gmail.com?subject=Being a good steward">Reply to this post</a></p>
-    <p><a href="<a href="rss.xml">Follow with RSS</a></p>
-
-</article>]]>
-</description>
-</item>
-
-<item>
-<title>Experiment in Cellphone-only Life</title>
-<link>https://ragamuffinjim.github.io/2026-05-08.html</link>
-<guid>https://ragamuffinjim.github.io/2026-05-08.html</guid>
-<pubDate>Sat, 08 May 2026 13:02 GMT</pubDate>
-<description><![CDATA[<article>
-      <h2>Experiment in Cellphone-only Life</h2>
-      <p>
-        <b>Posted:</b><time datetime="2026-05-08"> 8 May 2026</time> <br /><b>Currently reading:</b>
-        Nothing <br /><b>Currently binging:</b> NCIS: New Orleans
-        <br /><b>Current music genre:</b> Yesterday it was bluegrass
-      </p>
-
-<p>A recent study I bumped into online said that 16% of the US population is cellphone-only, meaning that the cellphone is the only computer that they have. That figure is considerably higher in other parts of the world. I find it hard to believe that the figure is only 16 % here. I personally know several people in my small circle of friends that are cell-only and bajillion other people who really should be.</p>
-
-      <p>For the past couple of years I have had this recurring question- why do I have so many computers? This question has taken many shapes and forms but basically boils down to <em>why don't I just use my cellphone for everything as it is the computer I use most of the time anyway?</em></p>
-
-<p>This post is the first post in an experiment where I am going to try a cellphone-only life for a month and see what it'll be like and if I can do it.</p>
-
-<p>Admittedly the main thing keeping me from doing this was just plain old laziness. We've set ourselves up with a pretty comfortable set up and I wasn't really wanting to mess with it. The second big issue it that from time to time I take some work home and I need more computer to do said work than a simple phone.</p>
-
-<p>Yesterday was one of those days where I was feeling that work was one of those things that I didn't want to participate in any longer. I am not going to leave any time soon, but I can see it on the horizon. When you start saying things like "I'd rather starve for the rest of my life than go in today" it might be time to leave.</p>
-
-<p>A plethora of little things that need to happen for going cellphone-only to work cloud my mind and I will start experimenting with them slowly but surely over the next week or two. Things like: <ul>
-<li>Can the phone drive the TV? After all the internet for me is mostly a replacement for cable TV.</li>
-<li>Can I get my wife on board and show her how all of this is going to work?</li>
-<li>Getting the adapters and docks I need to operate in desktop mode and to access thumbdrives and our external drives.</li>
-<li>Figuring out if my wife can still do the work that she occasionally needs to do from home.</li></ul></p>
-
-<p>All in all, right now I am excited by this life experiment. I am hoping that this experiment will reduce some clutter around the house and potentially reduce some expense and maybe make life easier. After all, I will only need to know one OS rather than the three that I have running around in my head right now. It would reduce my computer needs to the phone and a couple of peripheral devices which are not totally necessary but really nice to have.</p>
-
-<p>I also have hopes that living this lifestyle will reduce the time that gets wasted online. It is doubtful that it will in the short term but in the long term hopefully it will...</p>
-
-<p>That is it for this piece. Now I need to see if I can ge this piece moved over to Github so you can see it or if I need to give up and just use Blogger, which is super easy to use on the phone.</p>
-      <hr>
-<p>WRITTEN BY A HUMAN. No AI used.</p>
-<hr>
-<a href="mailto:ragamuffinjim@gmail.com?subject=Experiment in Cellphone-only Life" class="linkspage">
-        <p class="linkspage">Reply via email</p>
-      </a>
-      <a href="rss.xml" class="linkspage">
-        <p>Follow with RSS</p>
-      </a>
-    </article>]]>
-</description>
-</item>
-
-<item>
-<title>May 2 Ride</title>
-<link>https://ragamuffinjim.github.io/Cycling-May2.html</link>
-<guid>https://ragamuffinjim.github.io/Cycling-May2.html</guid>
-<pubDate>Sun, 03 May 2026 18:00:32 GMT</pubDate>
-<description><![CDATA[<article>
-      <img src="2026-05-02-ride.png" alt="map overlayed with a route" style="width: 50%; height: auto;">
-      <h2>May 2 Ride</h2>
-      <p>
-        <b>Posted:</b><time datetime=" 2026-05-03"> May 3, 2026</time> <br /><b>Currently reading:</b>
-        Nothing <br /><b>Currently binging:</b> Enterprise
-        <br /><b>Current music genre:</b> 50 Shades of Gray soundtrack
-      </p>
-      <p>So yesterday The Mrs went for a massage and rode her e-bike from the massage therapist over to her workplace. I
-        met up with her at the workplace on my e-bike and then we maundered all over town. </p>
-
-      <p>We rode over to the playa and had a picnic lunch. We hung out at the park for a long while watch people amble
-        around the park on a beautiful spring afternoon. We were especially enamoured of two boys who were just walking
-        around the duck pond exploring whatever was there for them to explore and chasing the food seeking ducks away
-        much to our amusement and the agitation of the ducks.</p>
-
-      <p>After lunch had settled we hopped on the e-bikes and worked our way around town, just leisurely goofing off.
-        The clouds started rolling and I was getting cold. It got up to about 70 eventually yesterday but while we were
-        out riding it was in the lower 60s. I decided that I needed to aim back to the house before I froze to death.
-      </p>
-
-      <p>As I am sure you would figure, the second we turned towards the house the sun came out from the clouds and I
-        was sweating like crazy and thought I might dehydrate and turn to dust before we got back to the house.</p>
-
-      <p>We ended up stopping by my sister's house for about an hour. She had some brussell sprouts for our son, who for
-        some reason that defies genetics, likes the nasty things.</p>
-
-      <p>While at my sister's we got all the gossip out in the open and solved all the world's pressing problems. So now
-        you don't have to worry about all of that, which is one of the many public services that I provide. ;-)</p>
-
-      <p>More of a note to myself here than anything you need to know: the Google fit thing says I rode 13.6 miles or so
-        but the odometer on the e-bike says that I rode just a little under 18 miles. Something is out of whack here.
-      </p>
-
-      <a href="mailto:ragamuffinjim@gmail.com?subject=May 2 Ride" class="linkspage">
-        <p class="linkspage">Reply via email</p>
-      </a>
-      <a href="rss.xml" class="linkspage">
-        <p>Follow with RSS</p>
-      </a>
-    </article>
-
-<item>
-<title>Tech Talk</title>
-<link>https://ragamuffinjim.github.io/tek-tok.html</link>
-<guid>https://ragamuffinjim.github.io/tek-tok.html</guid>
-<pubDate>Sun, 03 May 2026 18:29:32 GMT</pubDate>
-<description><![CDATA[<article>
-      <h2>Tech Talk</h2>
-      <p>
-        <b>Posted:</b><time datetime="2025-05-3">03 May 2026</time> <br /><b>Currently reading:</b>
-        Nothing <br /><b>Currently binging:</b> Enterprise
-        <br /><b>Current music genre:</b> 50 Shades of Gray Soundtrack
-      </p>
-      <p>Ok, here is a piece for the geeky, techie crowd. I don't really want to have many "geeky" articles here. I am
-        not really a geek, per se. My day job is as a professional cabinetmaker. Computers and ham radios have always
-        been more of a hobby than an avocation. But I do try to be geeky from time to time.</p>
-
-      <h3>The Hardware</h3>
-
-      <p>My tools are:
-      <ul>
-        <li>A 15" Lenovo Ideapad 3</li>
-        <li>Some sort of Lenovo tablet which hardly gets used</li>
-        <li>A Google Pixel 10 Pro phone</li>
-      </ul>
-      </p>
-
-      <p>On the Ideapad I have the Windows Subsystem for Linux working and the subsystem is mostly all about Emacs. I am
-        no expert on Emacs. Off and on for about 20 years now I play with Emacs. I'll play with it until something makes
-        me mad or confuses me and then I hang it up for a while. Then I'll start the cycle all over again.</p>
-
-      <p>The daily driver side of the laptop is whatever the latest iteration of Windows is. Not a fan of Windows but it
-        is what I need for work purposes.</p>
-
-      <h3>How this blog is written</h3>
-
-      <p>Simply. ;-)</p>
-
-      <p>I have templates for a webpage and for the RSS item. I open VSCode and "fill in the blanks" and then push
-        everything to Github.</p>
-
-      <h3>Dreams</h3>
-
-      <p>I always have the dream of doing everything through Emacs but to tell the truth that may not ever really
-        happen. Mostly this may not happen because I tend to be on the flaky side, but also...</p>
-
-      <p>...I wonder why I have so much computer stuff and am tempted to ditch everything but the phone and make that my
-        sole device for everything. Truth is that if Android had a computer-aided drafting app that was worth
-        half-a-damn I would've done it already. I need a drafting program for work.</p>
-
-      <p>Over the last few days I have discovered that even with a mouse and external keyboard blogging via the phone
-        might be an issue too. So, you know, I might just keep doing what I am doing for a little while longer.</p>
-
-      <p>So there you have it. It ain't much but there it is.</p>
-      <a href="mailto:ragamuffinjim@gmail.com?subject=Tech Talk" class="linkspage">
-        <p class="linkspage">Reply via email</p>
-      </a>
-      <a href="rss.xml" class="linkspage">
-        <p>Follow with RSS</p>
-      </a>
-    </article>]]>
-</description>
-</item>
-
-<item>
-<title>Time to Reboot</title>
-<link>https://ragamuffinjim.github.io/reboot.html</link>
-<guid>https://ragamuffinjim.github.io/reboot.html</guid>
-<pubDate>Sat, 03 May 2026 01:29:32 GMT</pubDate>
-<description><![CDATA[<article>
-            <p>
-                <b>Posted:</b><time datetime="2026-05-02"> 02 May 2026</time>
-                <br>
-                <b>Currently reading:</b> Nothing really <br>
-                <b>Currently binging:</b> Star Trek Enterprise, sort of but not really
-                <br>
-                <b>Current music genre:</b> Nothing really
-            </p>
-            <p>So last night I grabbed the laptop and booted the Linux side. Then I opened Emacs and inside of Emacs I
-                opened the RSS feedreader Elfeed. Then I spent about an hour reading posts from the four friends that
-                alone
-                comprise my entire feed.</p>
-
-            <p><b><i>LOVED. EVERY. MINUTE.</i></b></p>
-
-            <p>I was transported to Italy as I read posts of one friend walking parts of a loop around forty-four small
-                churches somewhere near is home town. Another friend told tales about pouring a cup of coffee into his
-                laptop. Yet another regaled me with stories of living in Israel in a time of war. It was a joy hearing
-                their
-                tales and seeing their pictures.</p>
-
-            <p>This is the way the internet, or at least socializing online, should be. Simple people telling us about
-                their
-                lives with simple tech. All of these guys follow each other via RSS and they only way to respond to most
-                of
-                them is via email. Both are very simple tech.</p>
-
-            <p>So the long and short of it is that I got the itch to be a part of this small web revolution again and
-                this
-                is the first post of my reboot.</p>
-
-            <p>I have a few decisions to make as to "how" I am going to do this but I am back out in the world living
-                the
-                small web life.</p>
-
-            <a href="mailto:ragamuffinjim@gmail.com?subject=Reboot" class="linkspage">
-                <p class="linkspage">Reply via email</p>
-            </a>
-            <a href="../rss.xml" class="linkspage">
-                <p>Follow with RSS</p>
-            </a>
-        </article>]]>
-</description>
-</item>
-
-<item>
-<title>No Mouse for the Computer</title>
-<link>https://ragamuffinjim.github.io/blog/key-commands-in-windows.html</link>
-<guid>https://ragamuffinjim.github.io/blog/key-commands-in-windows.html</guid>
-<pubDate>Sat, 24 Jan 2026 17:01:32 GMT</pubDate>
-<description><![CDATA[<article>
-            <!-- <h2>CHANGE THIS HERE</h2>
-            <p><b>Posted:</b><time datetime="CHANGE THIS HERE">CHANGE THIS HERE</time>
-                <br><b>Currently reading:</b> CHANGE THIS HERE
-                <br><b>Currently binging:</b> CHANGE THIS HERE
-                <br><b>Current music genre:</b> CHANGE THIS HERE
-            </p> -->
-            <h2>No Mouse for the computer</h2>
-            <p>June 9, 2024</p>
-            <p>Last Updated: 9:05 AM 6/9/2024</p>
-
-            <p><i>NOTE: This is a work-in-progress. This page will be updated as I learn how to do this.</i></p>
-
-            <p>Many people are impressed by folks who can print a page[^1] or that they can copy/paste,[^2]: or just
-                about anything
-                without the use of a mouse. For people who use the computer for hours everyday using a mouse seems less
-                efficient than
-                just typing in a couple of key commands and being done with it. For some, like yours truly, just trying
-                to find the
-                cursor in all this visual real estate can be a chore sometimes. So I have decided to find out if using
-                the keyboard for
-                what I do on a computer is any easier for me. I doubt it will speed me up in any substantive manner as I
-                don't know very
-                many of the commands and will have to use reference materials repeatedly throughout this experiment.</p>
-
-            <h3>Windows</h3>
-            <p>Also of note, this experiment will be done using the Windows side of this computer and not the Linux.
-                From the little
-                bit that I know the commands are probably the same in Mac and Linux but I can not guarantee this to be
-                true.</p>
-
-            <p>Emacs users, I am afraid you are on your own.</p>
-
-            <h3>Stock apps</h3>
-            <p>Also note that I want to use just the stock apps that came with Windows. So rather than apps that the
-                cool kids would
-                use, like VSCode and the Brave browser I will be using things like:</p>
-            <ul>
-                <li>Microsoft Edge, web browser</li>
-                <li>Notepad, text editor</li>
-                <li>Windows Media Player</li>
-                <li>the on-board File Explorer</li>
-                <li>the on-board utilities, like calculator</li>
-            </ul>
-            <p>As I look at this list I realize that I am in for an education. I am not very familiar with the Media
-                Player or Edge. I
-                haven't been a Windows user since 2006 so this may be a fun project just in that regard.</p>
-
-
-
-
-
-
-            <h3>Mouse Pointer</h3>
-            <p>As a pro-tip take a look at <a
-                    href="https://mcmw.abilitynet.org.uk/how-to-use-your-keyboard-to-control-the-mouse-pointer-in-windows-10">How
-                    to control the mouse pointer in Windows 10</a> and follow it. Sometimes you may need a mouse
-                pointer.</p>
-
-            <p>The page says Windows 10 but it works on my Windows 11 box as well.</p>
-
-            <h3>Let's get started</h3>
-            <h3>Opening an app</h3>
-            <p>In order for me to learn what to do I need to learn while doing it. I already have my computer booted up
-                and Notepad is
-                open. I am typing this out on Notepad already. Because this is one of my first times to do this sort of
-                thing I need to
-                open up a cheat sheet or three so that I can navigate around the computer in general and the app in
-                particular. So I
-                guess it might be a good idea to open Edge.</p>
-
-            <p>Simple enough- press the Windows key and when it opens up type in Edge, the press Enter. Et voila! Edge
-                opens up.</p>
-
-            <h4>Putting the window where you want it</h4>
-            <p>You can move the window wherever you want it in your visual real estate by pressing the Windows key and
-                using the arrow
-                keys. This is easy enough. Easy enough on my setup with two monitors too. Just cycle through until you
-                find the setup
-                you like.</p>
-
-            <h3>Ok Edge is up, now what?</h3>
-            <p>If you already have something open on your computer, like I have Notepad up and running you can use
-                Alt+Tab to select
-                which window you want to work in. I used this and selected my newly opened Edge window.</p>
-
-            <p>Once there, I discovered that Edge doesn't open automagically with the search bar active so I typed
-                Alt+d to activate
-                the search bar. I typed in “windows keyboard commands” and hit enter. Edge took me to Bing (of course)
-                and the very
-                first item in the search results was “Help from Microsoft.” Let me scroll down using the tab key and see
-                if I can select
-                that one.</p>
-
-            <p>Ok, the tab button worked, but I couldn't see where I was on the screen and it was just doing stuff so I
-                am going to try
-                scrolling down with the arrow keys and select my link that way...</p>
-
-            <p>And we easily found and clicked our page. <a
-                    href="https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec">Keyboard
-                    shortcuts in Windows.</a> I got that link by going back
-                to Edge using
-                Alt+Tab and when I got there I used Alt+d to get in the address bar and then hit Ctrl+c to copy the
-                link. Upon returning
-                to Notepad I simply pasted the link address into the link above.</p>
-
-            <h3>Need a new tab in Edge</h3>
-            <p>For this part of the experiment I want to have three tabs open in Edge all the time. One for Windows
-                keyboard shortcuts, <a
-                    href="https://support.microsoft.com/en-us/microsoft-edge/keyboard-shortcuts-in-microsoft-edge-50d3edab-30d9-c7e4-21ce-37fe2713cfad">another
-                    for Edge shortcuts,</a>
-                and yet another for a page last night that lists <a
-                    href="https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-apps-139014e7-177b-d1f3-eb2e-7298b2599a34">keyboard
-                    shortcuts for
-                    several different
-                    Microsoft apps</a> .</p>
-
-            <p>Now I am unfamiliar with Edge, but I do know that Edge is based on Google Chrome. In Chrome Ctrl+t will
-                open a new tab.
-                Let's see if that works. Ok, that worked and I managed to get Keyboard shortcuts for Edge and Keyboard
-                Shortcuts in apps
-                opened so that I have my reference material open while I do stuff here for fun.
-            </p>
-            <h3>Notepad</h3>
-            <p>Oddly enough, in this world of fancified text editors, when I just need a text editor and not all the
-                bull@#$% attached
-                to a beast like <a href="https://code.visualstudio.com/">VSCode</a> I like to find the dumbest text
-                editor that I can. I am talking about stuff like
-                Nano, Gedit,
-                Leafpad, and Notepad. One can get all twisted off and running down rabbit trails messing with all of
-                that fluff.
-                Sometimes, most of the time?, all that I need is a typewriter on a screen not a mini-os that can control
-                satellites.</p>
-
-            <h3>Keyboard shortcuts in Notepad</h3>
-            <p>Ctrl+c, Ctrl+x, Ctrl+v, Ctrl+f, all work as expected in Notepad.</p>
-
-            <p>Ctrl+left-arrow and Ctrl+right-arrow move the cursor forward or backward by word.</p>
-
-            <p>Ctrl+home moves the cursor to the beginning of the line. Ctrl+end moves it to the end of the line.</p>
-
-            <p>Once you move the cursor to the beginning of a word you can use the Ctrl+Shift+right-arrow or
-                Ctrl+Shift+left-arrow to
-                select the text you want to copy. Ctrl+c copies, Ctrl+x cuts, Ctrl+v pastes the selection where the
-                cursor is.</p>
-
-            <p>Notepad has a feature that let's one add a time stamp to the text file. Just press F5 and you have a
-                timestamp. I am
-                nowhere near done with this right now but the time is 9:00 AM 6/9/2024</p>
-
-            <p>[^1]: This would be CTRL + p.</p>
-            <p>[^2]: CTRL + c to copy, CTRL + x to cut, CTRL + v to paste.</p>
-
-
-            <a href="mailto:ragamuffinjim@gmail.com?subject=No-Mouse" class="linkspage">
-                <p class="linkspage">Reply via email</p>
-            </a>
-            <a href="../index.html" class="linkspage">
-                <p>Home</p>
-            </a>
-
-        </article>]]>
-</description>
-</item>
-
-<item>
-<title>GOING OLD SKOOL</title>
-<link>https://ragamuffinjim.github.io/2025-08-17-testing.html</link>
-<guid>https://ragamuffinjim.github.io/2025-08-17-testing.html</guid>
-<pubDate>Sun, 17 Agu 2025 17:40:32 CDT</pubDate>
-<description><![CDATA[<article>
-            <h2>Going back Old Skool</h2>
-            <p><b>Posted:</b><time datetime="2025-08-17T16:47-5:00"> 2025-08-17 4:47 CDT</time>
-                <br><b>Currently reading:</b> Death Come for the Archbishop by Willa Cather
-                <br><b>Currently binging:</b> X-Files
-                <br><b>Current music genre:</b> Fifty Shades movies soundtracks</p>
-            <p>Truth is that this is just a test post to see if I can do something. Github has pissed me off in that it's runners or something don't work for crap and so my org-to-blog setup is not working on THEIR end and I am frankly sick of trying to figure out where it is broken there. It worked like a champ on my end. This is too complicated for what I am doing so I am going back to the templates and fill in the blanks set up that I used to use. Too hell with all of that other drivel.</p>
-            <a href="mailto:ragamuffinjim@gmail.com?subject=Webpage Template" class="linkspage"><p class="linkspage">Reply via email</p></a>
-            <a href="../index.html" class="linkspage"><p>Home</p></a>
-            ]]>
-</description>
-</item>
-</channel>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ragamuffinjim</title>
+    <link>https://ragamuffinjim.github.io</link>
+    <description>This is my personal webpage. I built it because I want to be in a decentralized, free, open and democratic internet.</description>
+    <language>en-us</language>
+    <atom:link href="https://ragamuffinjim.github.io/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>AI Ate My Editor</title>
+      <link>https://ragamuffinjim.github.io/2026-12-12-justplaying.html</link>
+      <guid>https://ragamuffinjim.github.io/2026-12-12-justplaying.html</guid>
+      <pubDate>Mon, 14 Dec 2026 01:37:23 GMT</pubDate>
+      <description><![CDATA[
+        <article>
+          <header>
+            <h1>AI ate my editor!</h1>
+          </header>
+          <p>Ok so after trying to fiddle with Emacs again yesterday I decided that I was working the hard way with this blog and decided return to VSCode and play with that. I like VSCode because I can work away and open up a simple server and look at the project in a web browser while I work and then when I like it I can push a button or two in VSCode and send it over to Github to publish the webpage.</p>
+          <p>Well when I opened VSCode and started working nothing worked the way I remembered it working and VSCode had been taken over by some AI stuff and some predictive text thing that was annoying as hell. I mean annoying to the point that I could barely even work at all.</p>
+          <p>So I opened up a web browser and listed my complaints about whatever happened in VSCode that gave me predictive text and why none of of previous settings no longer worked, like using tab completion to close all my HTML tags.</p>
+          <p>Google gave me three or four options on how to fix the issue. I tried all the delicate surgical kind of things to fix it and none of them really worked. I was about to jumps ship and go back to using Notepad which is about the simplest text editor around. I am not really a big fan of that idea, so I ended up using what Google called a nuclear option and chose that.</p>
+          <p>Holy Carp! It worked! Even the formatting is better now. All the old settings work. VSCode may be back! \o/</p>
+          <p>So I am going to continue on my merry way with this page and do through the whole shebang and see if it works. I think I want to return to blogging and return to this "site" or whatever one calls it.</p>
+          <h2>Why Does Any of That Matter?</h2>
+          <p>Well a couple of reasons. Firstly, I say in the footer below that no generative AI was used in the making of this site <b><i>AND I MEAN IT!</i></b> I do not even use a spellchecker on this site. AI did not write one sentence of <a href="https://ragamuffinjim.github.io">this entire site.</a> It did not write one line of code for it either.</p>
+          <p>Secondly, I want this site to be me not some demented robot. This blog is going to be about <i>my</i> life, <i>my</i> writing. <i>my</i> creativity, <i>my</i> projects or whatever.</p>
+          <p>I have another blog where I play with AI and use AI to create stuff. I tell everyone what is AI generated. Sure, my batshit crazy mind had to come up with that stuff for AI to create. Only a moron would assume that stuff is real.</p>
+          <p>I know this is not much of a comeback post for the couple of people that may be following me but it is what it is, a comeback of sorts.</p>
+          <hr>
+          <p>WRITTEN BY A HUMAN. <a href="https://declare-ai.org/1.0.0-alpha1/none.html">NO generative AI used.</a></p>
+          <hr>
+          <p><a href="mailto:ragamuffinjim@gmail.com?subject=AI%20Ate%20My%20Editor">Reply to this post</a></p>
+          <p><a href="https://ragamuffinjim.github.io/rss.xml">Follow with RSS</a></p>
+        </article>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Being a good steward</title>
+      <link>https://ragamuffinjim.github.io/2026-05-17.html</link>
+      <guid>https://ragamuffinjim.github.io/2026-05-17.html</guid>
+      <pubDate>Sun, 17 May 2026 12:43:32 GMT</pubDate>
+      <description><![CDATA[
+        <article>
+          <header>
+            <h1>Being a good steward</h1>
+            <aside>Random thoughts on cybertech and being a good steward</aside>
+          </header>
+          <h2>Stewardship</h2>
+          <p>Let's just be honest here for a moment, I have never been much of an environmentatlist. That's not to say that I am necessarily opposed to evironmentalism. Stewardship of our resources is a very wise way to live after all. Living a sustainable lifestyle seems to take more time and money than I have ever had. So the end result is that I end up a net consumer rather than a producer.</p>
+          <p>We've tried several times to adopt a minimalist lifestyle. While this is, at times, is a huge priority we never seem to cross the finish line. Life seems to get in the way and most of the time the easy way is the way that gets taken. Adopting minimalism seems to be a perpetual goal. A goal that can never really be achieved but a lifelong goal that step by step makes life better as we try.</p>
+          <p>Digital stuff is a blessing and a curse. We can do so much to simplify life with the amazing technology we have today. We can keep all sorts of things digitally. Photos, music, files personal and professional, books, movies... the list goes on and on. This can simplify our lives on a grand scale once we figure out the ins-and-outs of what we need on a personal organic level.</p>
+          <p>There are a couple of downsides to our digital life though. Tech stuff seems to reproduce like rabbits. We all seem to have a phone, a computer, a tablet, smartwatch, printer, external storage, a plethora of wires, adapters, and associates single purpose peripheral things. Computer tech seems to be very non-minimalistic.</p>
+          <p>Then we have the electricity! Each and everyone of these things need power of some sort to function. I remember reading an article several years ago that said that keeping a desktop computer on all the time cost the consumer something like $15 a month or roughly $180 a year. Now multiply this by however many devices you have! Another study that I read stated that battery powered devices, like phones and tablets, may actually cost more due to the fact that most of us have <abbr title="Fear of Missing Out">FOMO</abbr> so we charge our devices more often than we probably need to.</p>
+          <p>Then we have the data centers that make our digital lives possible. I don't know how many data centers reside in Texas already but several more are being built as I type this out. Texas is generaly a hot and dry place. Data centers require massive amounts of power to operate and massive amounts of water to help cool the center down so the stuff doesn't over heat.</p>
+          <aside>This AI revolution is only making things worse</aside>
+          <p>These data centers have got me to thinking about my own footprint. I am a long standing netizen and want to participate in that world but are my choices driving the price of everything up and creating a world with air we can't breathe and unbearable temperatures?</p>
+          <p>The environment is one of the reasons why so many things in my own life are under scrutiny. Things like my car-dependence, doing my woodworking with hand tools instead of powertools, simplifying my web pages down to almost the simplest thing possible, and eliminating all the internet tech except for the cellphone.</p>
+          <p>I read a book not too long ago titled Abundance by Ezra Klein and some other dude of importance whose name is lost to me at the moment. It is kind of one of those utopian visionary tomes with a lot of grand ideas and, though it has some practical ideas, it is generally lacking of a plan on how to achieve those goals. In spite of this I did come away from the book with the thought that in this world there is enough for everyone but not enough for any one person's greed.</p>
+          <p>Maybe that is enough for this post.</p>
+          <hr>
+          <p>WRITTEN BY A HUMAN. <a href="https://declare-ai.org/1.0.0-alpha1/none.html">NO generative AI used.</a></p>
+          <hr>
+          <p><a href="mailto:ragamuffinjim@gmail.com?subject=Being%20a%20good%20steward">Reply to this post</a></p>
+          <p><a href="https://ragamuffinjim.github.io/rss.xml">Follow with RSS</a></p>
+        </article>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Experiment in Cellphone-only Life</title>
+      <link>https://ragamuffinjim.github.io/2026-05-08.html</link>
+      <guid>https://ragamuffinjim.github.io/2026-05-08.html</guid>
+      <pubDate>Fri, 08 May 2026 13:02:00 GMT</pubDate>
+      <description><![CDATA[
+        <article>
+          <h2>Experiment in Cellphone-only Life</h2>
+          <p>
+            <b>Posted:</b> <time datetime="2026-05-08">8 May 2026</time><br>
+            <b>Currently reading:</b> Nothing<br>
+            <b>Currently binging:</b> NCIS: New Orleans<br>
+            <b>Current music genre:</b> Yesterday it was bluegrass
+          </p>
+          <p>A recent study I bumped into online said that 16% of the US population is cellphone-only, meaning that the cellphone is the only computer that they have. That figure is considerably higher in other parts of the world. I find it hard to believe that the figure is only 16 % here. I personally know several people in my small circle of friends that are cell-only and bajillion other people who really should be.</p>
+          <p>For the past couple of years I have had this recurring question- why do I have so many computers? This question has taken many shapes and forms but basically boils down to <em>why don't I just use my cellphone for everything as it is the computer I use most of the time anyway?</em></p>
+          <p>This post is the first post in an experiment where I am going to try a cellphone-only life for a month and see what it'll be like and if I can do it.</p>
+          <p>Admittedly the main thing keeping me from doing this was just plain old laziness. We've set ourselves up with a pretty comfortable set up and I wasn't really wanting to mess with it. The second big issue it that from time to time I take some work home and I need more computer to do said work than a simple phone.</p>
+          <p>Yesterday was one of those days where I was feeling that work was one of those things that I didn't want to participate in any longer. I am not going to leave any time soon, but I can see it on the horizon. When you start saying things like "I'd rather starve for the rest of my life than go in today" it might be time to leave.</p>
+          <p>A plethora of little things that need to happen for going cellphone-only to work cloud my mind and I will start experimenting with them slowly but surely over the next week or two. Things like:</p>
+          <ul>
+            <li>Can the phone drive the TV? After all the internet for me is mostly a replacement for cable TV.</li>
+            <li>Can I get my wife on board and show her how all of this is going to work?</li>
+            <li>Getting the adapters and docks I need to operate in desktop mode and to access thumbdrives and our external drives.</li>
+            <li>Figuring out if my wife can still do the work that she occasionally needs to do from home.</li>
+          </ul>
+          <p>All in all, right now I am excited by this life experiment. I am hoping that this experiment will reduce some clutter around the house and potentially reduce some expense and maybe make life easier. After all, I will only need to know one OS rather than the three that I have running around in my head right now. It would reduce my computer needs to the phone and a couple of peripheral devices which are not totally necessary but really nice to have.</p>
+          <p>I also have hopes that living this lifestyle will reduce the time that gets wasted online. It is doubtful that it will in the short term but in the long term hopefully it will...</p>
+          <p>That is it for this piece. Now I need to see if I can ge this piece moved over to Github so you can see it or if I need to give up and just use Blogger, which is super easy to use on the phone.</p>
+          <hr>
+          <p>WRITTEN BY A HUMAN. No AI used.</p>
+          <hr>
+          <p class="linkspage"><a href="mailto:ragamuffinjim@gmail.com?subject=Experiment%20in%20Cellphone-only%20Life" class="linkspage">Reply via email</a></p>
+          <p><a href="https://ragamuffinjim.github.io/rss.xml" class="linkspage">Follow with RSS</a></p>
+        </article>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>May 2 Ride</title>
+      <link>https://ragamuffinjim.github.io/Cycling-May2.html</link>
+      <guid>https://ragamuffinjim.github.io/Cycling-May2.html</guid>
+      <pubDate>Sun, 03 May 2026 18:00:32 GMT</pubDate>
+      <description><![CDATA[
+        <article>
+          <img src="https://ragamuffinjim.github.io/2026-05-02-ride.png" alt="map overlayed with a route" style="width: 50%; height: auto;">
+          <h2>May 2 Ride</h2>
+          <p>
+            <b>Posted:</b> <time datetime="2026-05-03">May 3, 2026</time><br>
+            <b>Currently reading:</b> Nothing<br>
+            <b>Currently binging:</b> Enterprise<br>
+            <b>Current music genre:</b> 50 Shades of Gray soundtrack
+          </p>
+          <p>So yesterday The Mrs went for a massage and rode her e-bike from the massage therapist over to her workplace. I met up with her at the workplace on my e-bike and then we maundered all over town.</p>
+          <p>We rode over to the playa and had a picnic lunch. We hung out at the park for a long while watch people amble around the park on a beautiful spring afternoon. We were especially enamoured of two boys who were just walking around the duck pond exploring whatever was there for them to explore and chasing the food seeking ducks away much to our amusement and the agitation of the ducks.</p>
+          <p>After lunch had settled we hopped on the e-bikes and worked our way around town, just leisurely goofing off. The clouds started rolling and I was getting cold. It got up to about 70 eventually yesterday but while we were out riding it was in the lower 60s. I decided that I needed to aim back to the house before I froze to death.</p>
+          <p>As I am sure you would figure, the second we turned towards the house the sun came out from the clouds and I was sweating like crazy and thought I might dehydrate and turn to dust before we got back to the house.</p>
+          <p>We ended up stopping by my sister's house for about an hour. She had some brussell sprouts for our son, who for some reason that defies genetics, likes the nasty things.</p>
+          <p>While at my sister's we got all the gossip out in the open and solved all the world's pressing problems. So now you don't have to worry about all of that, which is one of the many public services that I provide. ;-)</p>
+          <p>More of a note to myself here than anything you need to know: the Google fit thing says I rode 13.6 miles or so but the odometer on the e-bike says that I rode just a little under 18 miles. Something is out of whack here.</p>
+          <p class="linkspage"><a href="mailto:ragamuffinjim@gmail.com?subject=May%202%20Ride" class="linkspage">Reply via email</a></p>
+          <p><a href="https://ragamuffinjim.github.io/rss.xml" class="linkspage">Follow with RSS</a></p>
+        </article>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Tech Talk</title>
+      <link>https://ragamuffinjim.github.io/tek-tok.html</link>
+      <guid>https://ragamuffinjim.github.io/tek-tok.html</guid>
+      <pubDate>Sun, 03 May 2026 18:29:32 GMT</pubDate>
+      <description><![CDATA[
+        <article>
+          <h2>Tech Talk</h2>
+          <p>
+            <b>Posted:</b> <time datetime="2026-05-03">03 May 2026</time><br>
+            <b>Currently reading:</b> Nothing<br>
+            <b>Currently binging:</b> Enterprise<br>
+            <b>Current music genre:</b> 50 Shades of Gray Soundtrack
+          </p>
+          <p>Ok, here is a piece for the geeky, techie crowd. I don't really want to have many "geeky" articles here. I am not really a geek, per se. My day job is as a professional cabinetmaker. Computers and ham radios have always been more of a hobby than an avocation. But I do try to be geeky from time to time.</p>
+          <h3>The Hardware</h3>
+          <p>My tools are:</p>
+          <ul>
+            <li>A 15" Lenovo Ideapad 3</li>
+            <li>Some sort of Lenovo tablet which hardly gets used</li>
+            <li>A Google Pixel 10 Pro phone</li>
+          </ul>
+          <p>On the Ideapad I have the Windows Subsystem for Linux working and the subsystem is mostly all about Emacs. I am no expert on Emacs. Off and on for about 20 years now I play with Emacs. I'll play with it until something makes me mad or confuses me and then I hang it up for a while. Then I'll start the cycle all over again.</p>
+          <p>The daily driver side of the laptop is whatever the latest iteration of Windows is. Not a fan of Windows but it is what I need for work purposes.</p>
+          <h3>How this blog is written</h3>
+          <p>Simply. ;-)</p>
+          <p>I have templates for a webpage and for the RSS item. I open VSCode and "fill in the blanks" and then push everything to Github.</p>
+          <h3>Dreams</h3>
+          <p>I always have the dream of doing everything through Emacs but to tell the truth that may not ever really happen. Mostly this may not happen because I tend to be on the flaky side, but also...</p>
+          <p>...I wonder why I have so much computer stuff and am tempted to ditch everything but the phone and make that my sole device for everything. Truth is that if Android had a computer-aided drafting app that was worth half-a-damn I would've done it already. I need a drafting program for work.</p>
+          <p>Over the last few days I have discovered that even with a mouse and external keyboard blogging via the phone might be an issue too. So, you know, I might just keep doing what I am doing for a little while longer.</p>
+          <p>So there you have it. It ain't much but there it is.</p>
+          <p class="linkspage"><a href="mailto:ragamuffinjim@gmail.com?subject=Tech%20Talk" class="linkspage">Reply via email</a></p>
+          <p><a href="https://ragamuffinjim.github.io/rss.xml" class="linkspage">Follow with RSS</a></p>
+        </article>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Time to Reboot</title>
+      <link>https://ragamuffinjim.github.io/reboot.html</link>
+      <guid>https://ragamuffinjim.github.io/reboot.html</guid>
+      <pubDate>Sun, 03 May 2026 01:29:32 GMT</pubDate>
+      <description><![CDATA[
+        <article>
+          <p>
+            <b>Posted:</b> <time datetime="2026-05-02">02 May 2026</time><br>
+            <b>Currently reading:</b> Nothing really<br>
+            <b>Currently binging:</b> Star Trek Enterprise, sort of but not really<br>
+            <b>Current music genre:</b> Nothing really
+          </p>
+          <p>So last night I grabbed the laptop and booted the Linux side. Then I opened Emacs and inside of Emacs I opened the RSS feedreader Elfeed. Then I spent about an hour reading posts from the four friends that alone comprise my entire feed.</p>
+          <p><b><i>LOVED. EVERY. MINUTE.</i></b></p>
+          <p>I was transported to Italy as I read posts of one friend walking parts of a loop around forty-four small churches somewhere near is home town. Another friend told tales about pouring a cup of coffee into his laptop. Yet another regaled me with stories of living in Israel in a time of war. It was a joy hearing their tales and seeing their pictures.</p>
+          <p>This is the way the internet, or at least socializing online, should be. Simple people telling us about their lives with simple tech. All of these guys follow each other via RSS and they only way to respond to most of them is via email. Both are very simple tech.</p>
+          <p>So the long and short of it is that I got the itch to be a part of this small web revolution again and this is the first post of my reboot.</p>
+          <p>I have a few decisions to make as to "how" I am going to do this but I am back out in the world living the small web life.</p>
+          <p class="linkspage"><a href="mailto:ragamuffinjim@gmail.com?subject=Reboot" class="linkspage">Reply via email</a></p>
+          <p><a href="https://ragamuffinjim.github.io/rss.xml" class="linkspage">Follow with RSS</a></p>
+        </article>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>No Mouse for the Computer</title>
+      <link>https://ragamuffinjim.github.io/blog/key-commands-in-windows.html</link>
+      <guid>https://ragamuffinjim.github.io/blog/key-commands-in-windows.html</guid>
+      <pubDate>Sat, 24 Jan 2026 17:01:32 GMT</pubDate>
+      <description><![CDATA[
+        <article>
+          <h2>No Mouse for the computer</h2>
+          <p>June 9, 2024</p>
+          <p>Last Updated: 9:05 AM 6/9/2024</p>
+          <p><i>NOTE: This is a work-in-progress. This page will be updated as I learn how to do this.</i></p>
+          <p>Many people are impressed by folks who can print a page[^1] or that they can copy/paste,[^2]: or just about anything without the use of a mouse. For people who use the computer for hours everyday using a mouse seems less efficient than just typing in a couple of key commands and being done with it. For some, like yours truly, just trying to find the cursor in all this visual real estate can be a chore sometimes. So I have decided to find out if using the keyboard for what I do on a computer is any easier for me. I doubt it will speed me up in any substantive manner as I don't know very many of the commands and will have to use reference materials repeatedly throughout this experiment.</p>
+          <h3>Windows</h3>
+          <p>Also of note, this experiment will be done using the Windows side of this computer and not the Linux. From the little bit that I know the commands are probably the same in Mac and Linux but I can not guarantee this to be true.</p>
+          <p>Emacs users, I am afraid you are on your own.</p>
+          <h3>Stock apps</h3>
+          <p>Also note that I want to use just the stock apps that came with Windows. So rather than apps that the cool kids would use, like VSCode and the Brave browser I will be using things like:</p>
+          <ul>
+            <li>Microsoft Edge, web browser</li>
+            <li>Notepad, text editor</li>
+            <li>Windows Media Player</li>
+            <li>the on-board File Explorer</li>
+            <li>the on-board utilities, like calculator</li>
+          </ul>
+          <p>As I look at this list I realize that I am in for an education. I am not very familiar with the Media Player or Edge. I haven't been a Windows user since 2006 so this may be a fun project just in that regard.</p>
+          <h3>Mouse Pointer</h3>
+          <p>As a pro-tip take a look at <a href="https://mcmw.abilitynet.org.uk/how-to-use-your-keyboard-to-control-the-mouse-pointer-in-windows-10">How to control the mouse pointer in Windows 10</a> and follow it. Sometimes you may need a mouse pointer.</p>
+          <p>The page says Windows 10 but it works on my Windows 11 box as well.</p>
+          <h3>Let's get started</h3>
+          <h3>Opening an app</h3>
+          <p>In order for me to learn what to do I need to learn while doing it. I already have my computer booted up and Notepad is open. I am typing this out on Notepad already. Because this is one of my first times to do this sort of thing I need to open up a cheat sheet or three so that I can navigate around the computer in general and the app in particular. So I guess it might be a good idea to open Edge.</p>
+          <p>Simple enough- press the Windows key and when it opens up type in Edge, the press Enter. Et voila! Edge opens up.</p>
+          <h4>Putting the window where you want it</h4>
+          <p>You can move the window wherever you want it in your visual real estate by pressing the Windows key and using the arrow keys. This is easy enough. Easy enough on my setup with two monitors too. Just cycle through until you find the setup you like.</p>
+          <h3>Ok Edge is up, now what?</h3>
+          <p>If you already have something open on your computer, like I have Notepad up and running you can use Alt+Tab to select which window you want to work in. I used this and selected my newly opened Edge window.</p>
+          <p>Once there, I discovered that Edge doesn't open automagically with the search bar active so I typed Alt+d to activate the search bar. I typed in “windows keyboard commands” and hit enter. Edge took me to Bing (of course) and the very first item in the search results was “Help from Microsoft.” Let me scroll down using the tab key and see if I can select that one.</p>
+          <p>Ok, the tab button worked, but I couldn't see where I was on the screen and it was just doing stuff so I am going to try scrolling down with the arrow keys and select my link that way...</p>
+          <p>And we easily found and clicked our page. <a href="https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec">Keyboard shortcuts in Windows.</a> I got that link by going back to Edge using Alt+Tab and when I got there I used Alt+d to get in the address bar and then hit Ctrl+c to copy the link. Upon returning to Notepad I simply pasted the link address into the link above.</p>
+          <h3>Need a new tab in Edge</h3>
+          <p>For this part of the experiment I want to have three tabs open in Edge all the time. One for Windows keyboard shortcuts, <a href="https://support.microsoft.com/en-us/microsoft-edge/keyboard-shortcuts-in-microsoft-edge-50d3edab-30d9-c7e4-21ce-37fe2713cfad">another for Edge shortcuts,</a> and yet another for a page last night that lists <a href="https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-apps-139014e7-177b-d1f3-eb2e-7298b2599a34">keyboard shortcuts for several different Microsoft apps</a>.</p>
+          <p>Now I am unfamiliar with Edge, but I do know that Edge is based on Google Chrome. In Chrome Ctrl+t will open a new tab. Let's see if that works. Ok, that worked and I managed to get Keyboard shortcuts for Edge and Keyboard Shortcuts in apps opened so that I have my reference material open while I do stuff here for fun.</p>
+          <h3>Notepad</h3>
+          <p>Oddly enough, in this world of fancified text editors, when I just need a text editor and not all the bull@#$% attached to a beast like <a href="https://code.visualstudio.com/">VSCode</a> I like to find the dumbest text editor that I can. I am talking about stuff like Nano, Gedit, Leafpad, and Notepad. One can get all twisted off and running down rabbit trails messing with all of that fluff. Sometimes, most of the time?, all that I need is a typewriter on a screen not a mini-os that can control satellites.</p>
+          <h3>Keyboard shortcuts in Notepad</h3>
+          <p>Ctrl+c, Ctrl+x, Ctrl+v, Ctrl+f, all work as expected in Notepad.</p>
+          <p>Ctrl+left-arrow and Ctrl+right-arrow move the cursor forward or backward by word.</p>
+          <p>Ctrl+home moves the cursor to the beginning of the line. Ctrl+end moves it to the end of the line.</p>
+          <p>Once you move the cursor to the beginning of a word you can use the Ctrl+Shift+right-arrow or Ctrl+Shift+left-arrow to select the text you want to copy. Ctrl+c copies, Ctrl+x cuts, Ctrl+v pastes the selection where the cursor is.</p>
+          <p>Notepad has a feature that let's one add a time stamp to the text file. Just press F5 and you have a timestamp. I am nowhere near done with this right now but the time is 9:00 AM 6/9/2024</p>
+          <p>[^1]: This would be CTRL + p.</p>
+          <p>[^2]: CTRL + c to copy, CTRL + x to cut, CTRL + v to paste.</p>
+          <p class="linkspage"><a href="mailto:ragamuffinjim@gmail.com?subject=No-Mouse" class="linkspage">Reply via email</a></p>
+          <p><a href="https://ragamuffinjim.github.io/index.html" class="linkspage">Home</a></p>
+        </article>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>GOING OLD SKOOL</title>
+      <link>https://ragamuffinjim.github.io/2025-08-17-testing.html</link>
+      <guid>https://ragamuffinjim.github.io/2025-08-17-testing.html</guid>
+      <pubDate>Sun, 17 Aug 2025 17:40:32 -0500</pubDate>
+      <description><![CDATA[
+        <article>
+          <h2>Going back Old Skool</h2>
+          <p>
+            <b>Posted:</b> <time datetime="2025-08-17T16:47-05:00">2025-08-17 4:47 CDT</time><br>
+            <b>Currently reading:</b> Death Come for the Archbishop by Willa Cather<br>
+            <b>Currently binging:</b> X-Files<br>
+            <b>Current music genre:</b> Fifty Shades movies soundtracks
+          </p>
+          <p>Truth is that this is just a test post to see if I can do something. Github has pissed me off in that it's runners or something don't work for crap and so my org-to-blog setup is not working on THEIR end and I am frankly sick of trying to figure out where it is broken there. It worked like a champ on my end. This is too complicated for what I am doing so I am going back to the templates and fill in the blanks set up that I used to use. Too hell with all of that other drivel.</p>
+          <p class="linkspage"><a href="mailto:ragamuffinjim@gmail.com?subject=Webpage%20Template" class="linkspage">Reply via email</a></p>
+          <p><a href="https://ragamuffinjim.github.io/index.html" class="linkspage">Home</a></p>
+        </article>
+      ]]></description>
+    </item>
+  </channel>
 </rss>
