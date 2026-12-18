@@ -57,4 +57,4 @@ Devotionals are no good unless you can apply something to your life today. So ho
 
 - Remember that I am like Zacchaeus in that I am a notorious sinner but Jesus knows my name
 - Remember where I came from. Just because I may now have a little bit of money, nice cars, nice house I really am no better than when I was that poor kid in the trailer park. And I am certainly not any better than the poor kid that lives in the trailer park today.
-- Remember that the richest person in the world, the wisest and most spiritual person on earth, and the drug addled slave to addiction all share something in common. They fart and all farts stink. No that's not it. They are sinners and just because they might have more, do more, and be more than me they are loved by Jesus just like me and Jesus knows their name too.
+- Remember that the richest person in the world, the wisest and most spiritual person on earth, and the drug addled slave to addiction all share something in common. They are sinners and just because they might have more, do more, and be more than me they are loved by Jesus just like me and Jesus knows their name too.
